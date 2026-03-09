@@ -1,0 +1,5 @@
+pydantic==2.6.1
+rich==13.7.0
+pyexiftool==0.5.6
+
+# This Tool Need From You Download exiftool If You Don't Have It

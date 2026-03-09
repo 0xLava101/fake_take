@@ -1,0 +1,25 @@
+{
+    "ProfileName": "Hassan Cairo",
+    "ProfileDescription" : "This Egyption Man Profile I Use It On Instgram Images",
+    "Platform": "Phone",
+
+    "CameraData": {
+        "Make": "Apple",
+        "Model": "iPhone 14 Pro",
+        "SerialNumber": "ABC123456",
+        "ExifVersion": "0230"
+    },
+
+    "DateTimeData": {
+        "DateTimeOriginal": "2025:07:15 14:33:21",
+        "ModifyDate": "2025:07:15 15:00:00",
+        "TimeZone": "+02:00"
+    },
+
+    "GPSData": {
+        "GPSLatitude": "30.0500",
+        "GPSLatitudeRef": "N",
+        "GPSLongitude": "31.2333",
+        "GPSLongitudeRef": "E"
+    }
+}
